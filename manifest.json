@@ -2,12 +2,12 @@
   "apps": [
     {
       "id": "niziu-video-browser-setup",
-      "version": "1.4.1",
-      "release_tag": "niziu-video-browser-setup-1.4.1",
-      "asset": "NiziUVideoBrowser-Setup-v1.4.1.exe",
-      "sha256": "7c4f40519a593c7e639917122508ec4deb35ae15c8c4090891e055c92729c522",
-      "size": 76999562,
-      "notes": "手動の更新確認ボタンを追加（左端レール下部）"
+      "version": "1.4.2",
+      "release_tag": "niziu-video-browser-setup-1.4.2",
+      "asset": "NiziUVideoBrowser-Setup-v1.4.2.exe",
+      "sha256": "8b132aeb7a9a0272a3d58afce2c937678cb69015534126e318818495dffc79fe",
+      "size": 77087328,
+      "notes": "投稿日を正確な日付に修正、音量入力欄を拡大、タイトルバーをダーク化、未視聴チェックは丸のみ、アイコンレールをハンバーガー式折りたたみサイドバーに、カテゴリチップの見切れ修正"
     }
   ]
 }
