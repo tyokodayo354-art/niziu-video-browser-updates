@@ -2,12 +2,12 @@
   "apps": [
     {
       "id": "niziu-video-browser-setup",
-      "version": "1.5.0",
-      "release_tag": "niziu-video-browser-setup-1.5.0",
-      "asset": "NiziUVideoBrowser-Setup-v1.5.0.exe",
-      "sha256": "56378ed6db42495d9c9210a09df8c35bcbdde59af0e64d96acea502a551bff5d",
-      "size": 128818032,
-      "notes": "動画保存機能（右クリック・画質選択・保存先・進捗）、画質表示と選択、10秒スキップ、終了画面トグル"
+      "version": "1.5.1",
+      "release_tag": "niziu-video-browser-setup-1.5.1",
+      "asset": "NiziUVideoBrowser-Setup-v1.5.1.exe",
+      "sha256": "5321024f1c78d7e9121c5f1f759d31b3be5723f63a7c833f70036b391f5c1d91",
+      "size": 128899930,
+      "notes": "更新提案をアプリ内のダークモーダルに変更、JYP EntertainmentチャンネルのNiziU動画115本追加、Discordアクティビティ表示（YouTubeボタン付き）、FluentFlyout/メディアキー連携、字幕選択、1曲リピート"
     }
   ]
 }
