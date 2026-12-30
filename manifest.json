@@ -2,12 +2,12 @@
   "apps": [
     {
       "id": "niziu-video-browser-setup",
-      "version": "1.5.1",
-      "release_tag": "niziu-video-browser-setup-1.5.1",
-      "asset": "NiziUVideoBrowser-Setup-v1.5.1.exe",
-      "sha256": "5321024f1c78d7e9121c5f1f759d31b3be5723f63a7c833f70036b391f5c1d91",
-      "size": 128899930,
-      "notes": "更新提案をアプリ内のダークモーダルに変更、JYP EntertainmentチャンネルのNiziU動画115本追加、Discordアクティビティ表示（YouTubeボタン付き）、FluentFlyout/メディアキー連携、字幕選択、1曲リピート"
+      "version": "1.5.2",
+      "release_tag": "niziu-video-browser-setup-1.5.2",
+      "asset": "NiziUVideoBrowser-Setup-v1.5.2.exe",
+      "sha256": "a7bfd9129a0f1e131374b67ab482d3be17e48e8219a1136a13b7e463ec8fc2a8",
+      "size": 128904733,
+      "notes": "検索のAND/OR/除外絞り込み（空白=かつ、OR/または=または、-語=除外）、誕生日企画（#NiziU_BDay）をスペシャル/誕生日企画に一本化、視聴済みチェックは30秒視聴後（短い動画は半分）に付くよう変更"
     }
   ]
 }
