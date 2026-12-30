@@ -2,12 +2,12 @@
   "apps": [
     {
       "id": "niziu-video-browser-setup",
-      "version": "1.5.3",
-      "release_tag": "niziu-video-browser-setup-1.5.3",
-      "asset": "NiziUVideoBrowser-Setup-v1.5.3.exe",
-      "sha256": "e8bba188cb075b0f1f9d647ae4a28d442a2e45e3b2b0b8a26fc2ad6cf5a0682e",
-      "size": 128901896,
-      "notes": "プレイヤーにマウスを入れてもYouTube標準UI（タイトル/チャンネル名/下部バー等）が出ないよう透明オーバーレイで遮断。クリックで再生/一時停止、ダブルクリックと全画面ボタンはオーバーレイ込みで全画面、右クリックメニューは維持"
+      "version": "1.5.4",
+      "release_tag": "niziu-video-browser-setup-1.5.4",
+      "asset": "NiziUVideoBrowser-Setup-v1.5.4.exe",
+      "sha256": "ce416303d5c7fa6c04375f0fce4837ab1b32eb6e945d0235cfe5276742c13178",
+      "size": 128833402,
+      "notes": "検索欄のプレースホルダーを短くして見切れを修正（「検索（かつ・OR・-除外）」、詳細はツールチップ）、検索欄の幅も拡大"
     }
   ]
 }
