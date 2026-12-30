@@ -2,12 +2,12 @@
   "apps": [
     {
       "id": "niziu-video-browser-setup",
-      "version": "1.4.2",
-      "release_tag": "niziu-video-browser-setup-1.4.2",
-      "asset": "NiziUVideoBrowser-Setup-v1.4.2.exe",
-      "sha256": "8b132aeb7a9a0272a3d58afce2c937678cb69015534126e318818495dffc79fe",
-      "size": 77087328,
-      "notes": "投稿日を正確な日付に修正、音量入力欄を拡大、タイトルバーをダーク化、未視聴チェックは丸のみ、アイコンレールをハンバーガー式折りたたみサイドバーに、カテゴリチップの見切れ修正"
+      "version": "1.5.0",
+      "release_tag": "niziu-video-browser-setup-1.5.0",
+      "asset": "NiziUVideoBrowser-Setup-v1.5.0.exe",
+      "sha256": "56378ed6db42495d9c9210a09df8c35bcbdde59af0e64d96acea502a551bff5d",
+      "size": 128818032,
+      "notes": "動画保存機能（右クリック・画質選択・保存先・進捗）、画質表示と選択、10秒スキップ、終了画面トグル"
     }
   ]
 }
