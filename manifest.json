@@ -2,12 +2,12 @@
   "apps": [
     {
       "id": "niziu-video-browser-setup",
-      "version": "1.6.3",
-      "release_tag": "niziu-video-browser-setup-1.6.3",
-      "asset": "NiziUVideoBrowser-Setup-v1.6.3.exe",
-      "sha256": "b2445553c245946670e291dc6ae69448753f28d7fd3ee936abc5bc9543a645ff",
-      "size": 129008504,
-      "notes": "高画質エンジンで再生が始まらない問題を修正（yt-dlp -j＋http_headers保持＋メインプロセスで事前検証＋ローカルプロキシ経由再生、失敗時は埋め込みへ自動フォールバック）。画質を自動（埋め込み）に変えても再生しない問題も修正（読み込み中の高画質エンジン結果が後から埋め込みを上書きする競合を世代トークンで防止、埋め込み自動再生リトライ、準備前クリックのガード）"
+      "version": "1.6.4",
+      "release_tag": "niziu-video-browser-setup-1.6.4",
+      "asset": "NiziUVideoBrowser-Setup-v1.6.4.exe",
+      "sha256": "39d5581cbeee71ecdb4f47316932d6c14a17c247669198c03892451490019cd0",
+      "size": 129060058,
+      "notes": "バージョンを下げる機能を追加（左メニューの「バージョンを戻す」から過去バージョン一覧を選んで、その版のインストーラーをダウンロード・実行。更新確認とは独立した作りなので、更新確認が壊れていても使える）"
     }
   ]
 }
