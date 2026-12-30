@@ -2,12 +2,12 @@
   "apps": [
     {
       "id": "niziu-video-browser-setup",
-      "version": "1.6.1",
-      "release_tag": "niziu-video-browser-setup-1.6.1",
-      "asset": "NiziUVideoBrowser-Setup-v1.6.1.exe",
-      "sha256": "66fa42df24df3919b28e5d5a5ada17f7fc4f6c99a1263f7ef23009239241cd3c",
-      "size": 128912095,
-      "notes": "更新確認の「最新のバージョンです」等のWindows通知をアプリ内トースト表示に変更（保存完了/失敗・更新エラーもアプリ内化、electron.app.Electron表示を解消）"
+      "version": "1.6.2",
+      "release_tag": "niziu-video-browser-setup-1.6.2",
+      "asset": "NiziUVideoBrowser-Setup-v1.6.2.exe",
+      "sha256": "afee6c50756abc51138c37ea64a03e45d0a455a4089ab52c52f5e2b93b25dcd4",
+      "size": 128998652,
+      "notes": "FluentFlyout/SMTC表示対策（無音アンカー音声でメディアセッション登録）、自作アイコン（虹＋N）、検索のスペース・記号無視（whatif=What if）、スペースキー再生/一時停止固定、視聴履歴（続きから再生）、新着チェック（公式/JYP最新を自動分類追加）、字幕オフ修正、画質対策（高画質エンジン720p既定・埋め込み1920x1080描画スケール・広告ブロック見直し）"
     }
   ]
 }
