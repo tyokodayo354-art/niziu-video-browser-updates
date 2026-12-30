@@ -2,12 +2,12 @@
   "apps": [
     {
       "id": "niziu-video-browser-setup",
-      "version": "1.5.4",
-      "release_tag": "niziu-video-browser-setup-1.5.4",
-      "asset": "NiziUVideoBrowser-Setup-v1.5.4.exe",
-      "sha256": "ce416303d5c7fa6c04375f0fce4837ab1b32eb6e945d0235cfe5276742c13178",
-      "size": 128833402,
-      "notes": "検索欄のプレースホルダーを短くして見切れを修正（「検索（かつ・OR・-除外）」、詳細はツールチップ）、検索欄の幅も拡大"
+      "version": "1.6.0",
+      "release_tag": "niziu-video-browser-setup-1.6.0",
+      "asset": "NiziUVideoBrowser-Setup-v1.6.0.exe",
+      "sha256": "8a74c17619c096d146aee31f45ff38ac3a008c9b2b03624193f684dbc85c9bef",
+      "size": 128898044,
+      "notes": "番組公式チャンネルのNiziU動画228本を追加（Mnet/M COUNTDOWN、KBS、SBS、MBC、THE SHOW/SHOW CHAMPION、dingo、THE FIRST TAKE、CDTV、MUSIC STATION等、全3,640本）、Behind混ざり7本をBehind側へ移動、タブ・カテゴリを無視した「全部」表示と全件横断検索を追加"
     }
   ]
 }
