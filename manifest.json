@@ -2,12 +2,12 @@
   "apps": [
     {
       "id": "niziu-video-browser-setup",
-      "version": "1.6.2",
-      "release_tag": "niziu-video-browser-setup-1.6.2",
-      "asset": "NiziUVideoBrowser-Setup-v1.6.2.exe",
-      "sha256": "afee6c50756abc51138c37ea64a03e45d0a455a4089ab52c52f5e2b93b25dcd4",
-      "size": 128998652,
-      "notes": "FluentFlyout/SMTC表示対策（無音アンカー音声でメディアセッション登録）、自作アイコン（虹＋N）、検索のスペース・記号無視（whatif=What if）、スペースキー再生/一時停止固定、視聴履歴（続きから再生）、新着チェック（公式/JYP最新を自動分類追加）、字幕オフ修正、画質対策（高画質エンジン720p既定・埋め込み1920x1080描画スケール・広告ブロック見直し）"
+      "version": "1.6.3",
+      "release_tag": "niziu-video-browser-setup-1.6.3",
+      "asset": "NiziUVideoBrowser-Setup-v1.6.3.exe",
+      "sha256": "b2445553c245946670e291dc6ae69448753f28d7fd3ee936abc5bc9543a645ff",
+      "size": 129008504,
+      "notes": "高画質エンジンで再生が始まらない問題を修正（yt-dlp -j＋http_headers保持＋メインプロセスで事前検証＋ローカルプロキシ経由再生、失敗時は埋め込みへ自動フォールバック）。画質を自動（埋め込み）に変えても再生しない問題も修正（読み込み中の高画質エンジン結果が後から埋め込みを上書きする競合を世代トークンで防止、埋め込み自動再生リトライ、準備前クリックのガード）"
     }
   ]
 }
