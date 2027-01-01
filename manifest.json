@@ -2,12 +2,12 @@
   "apps": [
     {
       "id": "niziu-video-browser-setup",
-      "version": "1.6.8",
-      "release_tag": "niziu-video-browser-setup-1.6.8",
-      "asset": "NiziUVideoBrowser-Setup-v1.6.8.exe",
-      "sha256": "5e5eaffdbb7203f7ebf84b79c857175b718196f6e2d8b91959888b419bcff5d7",
-      "size": 128998573,
-      "notes": "番組公式タブに「番組トーク・コメント」カテゴリを追加（Mステ・CDTV等のトーク/コメント/インタビュー系60本を1つのチップに集約。既収録50本の付け替え＋未収録10本を新規追加：MステAlwaySコメント、CDTV質問動画5本＋コメントShorts、KCON BACKSTAGE Q&A・MEET&GREETティーザー、hello82 Question Parade）。全3,650本"
+      "version": "1.6.9",
+      "release_tag": "niziu-video-browser-setup-1.6.9",
+      "asset": "NiziUVideoBrowser-Setup-v1.6.9.exe",
+      "sha256": "e011afd35bd65d30b08fe128803f1a868dfa5e73d2611d46a17c04f012213118",
+      "size": 129097512,
+      "notes": "「番組トーク・コメント」を60本→129本に拡充（スペース版で追加調査した未収録68本を新規追加＋既収録1本を付け替え。CDTVコメントShorts、KCON CHECK IN、日テレNEWSカルチャー、あざとくて何が悪いの?、めざまし、韓国番組のインタビュー等）。既存10本の再生回数・日付・タイトルも修正。全3,718本"
     }
   ]
 }
