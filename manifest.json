@@ -2,12 +2,12 @@
   "apps": [
     {
       "id": "niziu-video-browser-setup",
-      "version": "1.6.7",
-      "release_tag": "niziu-video-browser-setup-1.6.7",
-      "asset": "NiziUVideoBrowser-Setup-v1.6.7.exe",
-      "sha256": "51ee82caa680198b8294390d04c70497d91cf84b1021aabbf8fa16251a04aa62",
-      "size": 129088678,
-      "notes": "視聴履歴がアプリを閉じると消える問題を修正（画面をランダムなポートで配信しているためlocalStorageの保存先が起動ごとに変わっていた。履歴・視聴済み・音量・画質・リピート・字幕・新着追加分をuserDataのファイル保存に切り替え、旧版でlocalStorageに残っていた履歴・視聴済みも初回に自動で引き継ぐ）。キーボードショートカット追加（J/Lで10秒戻る/進む、Kで再生/一時停止、Mミュート、F全画面、N/Pで次/前の動画、0〜9で位置ジャンプ、矢印キーで5秒移動・音量）。連続再生追加（動画が終わったら今のリストの次の動画へ自動で進む。コントロールバーのボタンでオン/オフ、既定オン、1曲リピート優先、リスト最後で停止）"
+      "version": "1.6.8",
+      "release_tag": "niziu-video-browser-setup-1.6.8",
+      "asset": "NiziUVideoBrowser-Setup-v1.6.8.exe",
+      "sha256": "5e5eaffdbb7203f7ebf84b79c857175b718196f6e2d8b91959888b419bcff5d7",
+      "size": 128998573,
+      "notes": "番組公式タブに「番組トーク・コメント」カテゴリを追加（Mステ・CDTV等のトーク/コメント/インタビュー系60本を1つのチップに集約。既収録50本の付け替え＋未収録10本を新規追加：MステAlwaySコメント、CDTV質問動画5本＋コメントShorts、KCON BACKSTAGE Q&A・MEET&GREETティーザー、hello82 Question Parade）。全3,650本"
     }
   ]
 }
